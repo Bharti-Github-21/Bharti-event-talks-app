@@ -1,0 +1,105 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.search-container {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#searchInput {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 86, 179, 0.3);
+}
+
+.schedule-container {
+    position: relative;
+    padding-left: 40px;
+}
+
+.schedule-item {
+    background-color: #fff;
+    border-left: 4px solid #0056b3;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.schedule-item.break {
+    background-color: #e9ecef;
+    border-left-color: #6c757d;
+    text-align: center;
+    font-weight: bold;
+}
+
+.schedule-item.hidden {
+    display: none;
+}
+
+.item-time {
+    font-weight: bold;
+    color: #0056b3;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.item-title {
+    font-size: 1.4em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.item-speakers {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.item-categories {
+    margin-top: 15px;
+}
+
+.category-tag {
+    display: inline-block;
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.9em;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}

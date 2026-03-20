@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of AI: Beyond Neural Networks",
+    "speakers": ["Dr. Evelyn Reed"],
+    "categories": ["AI", "Machine Learning", "Future Tech"],
+    "duration": 60,
+    "description": "A deep dive into the next generation of artificial intelligence, exploring concepts beyond traditional neural networks, including neuro-symbolic AI and quantum machine learning."
+  },
+  {
+    "title": "Building Scalable Web Applications with Micro-Frontends",
+    "speakers": ["John Doe", "Jane Smith"],
+    "categories": ["Web Development", "Architecture", "JavaScript"],
+    "duration": 60,
+    "description": "Learn how to break down your monolithic frontend into manageable, independent micro-frontends to improve scalability, maintainability, and team autonomy."
+  },
+  {
+    "title": "Cybersecurity in a Post-Quantum World",
+    "speakers": ["Alice Johnson"],
+    "categories": ["Cybersecurity", "Quantum Computing", "Cryptography"],
+    "duration": 60,
+    "description": "An essential talk for developers and security professionals on the threats posed by quantum computers to current encryption standards and how to prepare for a post-quantum cryptographic future."
+  },
+  {
+    "title": "Modern CSS: From Flexbox to Container Queries",
+    "speakers": ["Sam Lee"],
+    "categories": ["Web Development", "CSS", "Frontend"],
+    "duration": 60,
+    "description": "Unlock the full potential of modern CSS. This talk covers the latest features that allow for creating complex, responsive layouts with cleaner and more efficient code."
+  },
+  {
+    "title": "The Rise of WASM: High-Performance Code on the Web",
+    "speakers": ["Maria Garcia", "Chen Wang"],
+    "categories": ["WebAssembly", "Performance", "Web Development"],
+    "duration": 60,
+    "description": "Discover how WebAssembly (WASM) is enabling near-native performance for web applications. We'll explore use cases, performance benchmarks, and how to get started with Rust and Go."
+  },
+  {
+    "title": "Ethical AI: Navigating the Grey Areas",
+    "speakers": ["Dr. Ben Carter"],
+    "categories": ["AI", "Ethics"],
+    "duration": 60,
+    "description": "This thought-provoking session discusses the ethical challenges and responsibilities in developing AI systems, from bias in algorithms to the societal impact of automation."
+  }
+]

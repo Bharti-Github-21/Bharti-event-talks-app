@@ -1,0 +1,11 @@
+{
+  "name": "event-talks-app",
+  "version": "1.0.0",
+  "description": "A simple one-page website for a tech talk event.",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
